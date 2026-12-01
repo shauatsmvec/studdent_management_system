@@ -16,7 +16,7 @@
 
 const CONFIG = {
   // Replace this with your actual deployed Render service URL when deploying to Netlify:
-  PRODUCTION_API_URL: "https://student-management-backend.onrender.com/api",
+  PRODUCTION_API_URL: "https://studdent-management-backend.onrender.com/api",
 
   // Local Django server default URL:
   LOCAL_API_URL: "http://127.0.0.1:8000/api",
